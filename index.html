@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Developer Portfolio</title>
+    <meta name="description" content="A personal portfolio website showcasing web development projects, skills, and contact information for a passionate developer.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header role="banner">
+        <h1>My Portfolio</h1>
+        <nav role="navigation">
+            <ul>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+            </ul>
+            <!-- Hamburger icon -->
+            <div class="hamburger" id="hamburger" onclick="toggleMenu()">&#9776;</div> 
+        </nav>
+    </header>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="caption">
+    <button class="close" aria-label="Close image">&times;</button>
+    <img class="lightbox-content" id="lightbox-img" src="" alt="Project Image">
+    <div id="caption" class="caption"></div>
+    </div>
+
+    <main role="main">
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Hello! I'm passionate about web development and creating meaningful digital experiences. This is my personal website where I share my projects and thoughts.</p>
+        </section>
+
+        <section id="projects">
+            <h2>My Projects</h2>
+
+            <div class="project-filters">
+            <button onclick="filterProjects('all')">All</button>
+            <button onclick="filterProjects('web')">Web</button>
+            <button onclick="filterProjects('blog')">Blog</button>
+            <button onclick="filterProjects('ecommerce')">E-commerce</button>
+            </div>
+
+            <div class="project-card" data-category="web">
+            <img src="portfolio.jpg" alt="Portfolio website screenshot" loading="lazy">
+            <h3>Web Portfolio</h3>
+            <p>A responsive website showcasing my work.</p>
+            </div>
+
+            <div class="project-card" data-category="blog">
+            <img src="blog.jpg" alt="Blog platform interface" loading="lazy"> 
+            <h3>Blog App</h3>
+            <p>A blogging platform built with HTML, CSS, and JavaScript.</p>
+            </div>
+
+            <div class="project-card" data-category="ecommerce">
+            <img src="ecommerce.jpg" alt="E-commerce prototype">
+            <h3>E-commerce Site</h3>
+            <p>An online store prototype with shopping cart functionality.</p>
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills</h2>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Responsive Web Design</li>
+                <li>Version Control (Git)</li>
+                <li>React.js</li>
+                <li>Node.js</li>
+                <li>Python</li>
+                <li>SQL Databases</li>
+                <li>UI/UX Design Principles</li>
+            </ul>
+        </section>
+
+        <section id="contact">     
+        <h2 id="contact-heading">Contact Us</h2>
+            <form id="contact-form" role="form" action="/submit-contact" method="post" novalidate>
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required aria-describedby="name-error"><br>
+                <small class="error-message" id="name-error"></small><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required aria-describedby="email-error"><br>
+                <small class="error-message" id="email-error"></small><br>
+
+                <label for="message">Message:</label><br>
+                <textarea id="message" name="message" rows="4" cols="50" required aria-describedby="message-error"></textarea><br>
+                <small class="error-message"></small><br>
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; 2026 Site Name. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

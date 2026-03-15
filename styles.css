@@ -1,0 +1,405 @@
+img,
+video,
+iframe {
+  max-width: 100%;
+  height: auto;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Reset some default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base styles for the page */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header styling */
+header {
+  background-color: #222;       /* Dark background for contrast */
+  color: #fff;                  /* White text for readability */
+  padding: 1rem 2rem;           /* Comfortable spacing */
+  display: flex;                /* Flexbox for layout */
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Header title */
+header h1 {
+  font-size: 1.5rem;            /* Slightly larger title */
+  font-weight: bold;
+  margin: 0;
+  letter-spacing: 1px;          /* Subtle spacing for modern look */
+}
+
+/* Navigation bar */
+nav ul {
+  list-style: none;
+  display: none;
+  gap: 1.5rem;                  /* Space between links */
+  margin: 0;
+  padding: 0;
+}
+
+nav ul.show {
+  display: flex; /* shown when 'show' class is added */
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 500;             /* Medium weight for clarity */
+  transition: color 0.3s ease;  /* Smooth hover effect */
+}
+
+nav a:hover {
+  color: #ff9800;               /* Accent color on hover */
+  text-decoration: underline;
+}
+
+
+/* About Me section */
+#about {
+  max-width: 800px;        /* Keeps text comfortably readable */
+  margin: 2rem auto;       /* Centers section with vertical spacing */
+  padding: 1.5rem;         /* Adds breathing room inside */
+  text-align: center;      /* Centers text for a friendly tone */
+  background-color: #fff;  /* Light background for contrast */
+  border-radius: 6px;      /* Soft rounded corners */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* Subtle shadow */
+}
+
+#about h2 {
+  font-size: 1.8rem;       /* Larger heading */
+  margin-bottom: 1rem;     /* Space below heading */
+  color: #444;
+}
+
+#about p {
+  font-size: 1.1rem;       /* Slightly larger than default body text */
+  line-height: 1.8;        /* Comfortable spacing between lines */
+  margin-bottom: 1rem;     /* Space between paragraphs */
+  color: #555;             /* Softer text color for readability */
+}
+
+/* Projects section */
+#projects {
+  text-align: center;      /* Centers text for a friendly tone */
+  display: flex;              /* Flexbox for layout */
+  flex-wrap: wrap;            /* Wrap cards to new lines */
+  gap: 2rem;                  /* Space between cards */
+  justify-content: center;    /* Center cards horizontally */
+  margin: 2rem auto;
+  max-width: 800px;        /* Keeps layout contained */
+  padding: 1.5rem; 
+}
+
+.project-filters button {
+  margin: 0 0.5rem 1rem 0;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #222;
+  color: #fff;
+  transition: background-color 0.3s;
+}
+
+.project-filters button:hover,
+.project-filters button.active {
+  background-color: #ff9800;
+}
+
+/* Individual project card */
+.project-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;   
+  background-color: #fff;     /* Card background */
+  border-radius: 8px;         /* Rounded corners */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Subtle shadow */
+  padding: 1.5rem;
+  margin: 0.5rem;
+  flex: 1 1 300px;            /* Flexible width, min 300px */
+  text-align: center;         /* Center content */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.project-card:hover {
+  transform: translateY(-5px); /* Lift effect */
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+/* Project images inside cards */
+.project-card img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+}
+
+/* Project titles */
+.project-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: #444;
+}
+
+/* Project description */
+.project-card p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Skills section */
+#skills {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+}
+
+#skills h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #444;
+  text-align: center;
+}
+
+/* Skills list */
+#skills ul {
+  list-style: none;         /* Remove default bullets */
+  padding: 0;
+}
+
+#skills li {
+  font-size: 1.1rem;
+  margin: 0.75rem 0;
+  padding-left: 2rem;       /* Space for icon */
+  position: relative;
+  color: #555;
+}
+
+/* Add icons with ::before */
+#skills li::before {
+  content: "✔";             /* Example icon (checkmark) */
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: #ff9800;           /* Accent color */
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+/* Contact section */
+#contact {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#contact h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #444;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #333;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+input:focus, textarea:focus {
+  border-color: #ff9800;
+  outline: none;
+  box-shadow: 0 0 4px rgba(255,152,0,0.5);
+}
+
+/* Submit button */
+button {
+  display: block;
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #222;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #ff9800;
+  color: #222;
+}
+
+/* Base styles already defined above */
+/* Large devices (desktops, 901px and up) */
+@media (min-width: 901px) {
+  #projects {
+    justify-content: flex-start;  /* Align cards to the left */
+  }
+
+  .project-card {
+    flex: 1 1 300px;              /* Standard card width */
+  }
+}
+
+/* Medium devices (tablets, 601px–900px) */ /* breakpoint at 768px */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  nav ul {
+    display: none;
+  }
+
+  nav.active ul {
+    display: block;
+    flex-direction: column;
+  }
+}
+
+/* Small devices (phones, up to 600px) */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;       /* Stack title and nav vertically */
+    text-align: center;
+  }
+
+  nav ul {
+    flex-direction: column;       /* Stack nav links */
+    gap: 0.75rem;
+  }
+
+  #about {
+    padding: 1rem;                /* Reduce padding for smaller screens */
+  }
+
+  #projects {
+    flex-direction: column;       /* Stack project cards vertically */
+    align-items: center;
+  }
+
+  .project-card {
+    flex: 1 1 100%;               /* Full width cards */
+    margin: 1rem 0;
+  }
+
+  #contact {
+    padding: 1rem;                /* Compact form spacing */
+  }
+}
+
+  #projects {
+    justify-content: space-around; /* Spread cards evenly */
+  }
+
+  .project-card {
+    flex: 1 1 45%;                /* Two cards per row */
+    -webkit-transform: translateY(-5px);
+    -ms-transform: translateY(-5px);
+    transform: translateY(-5px);
+
+    -webkit-transition: transform 0.3s ease;
+    transition: transform 0.3s ease; 
+  }
+
+.project-card:hover {
+  -webkit-transform: translateY(-5px);
+  -ms-transform: translateY(-5px);
+  transform: translateY(-5px);
+  }
+}
+
+
+/* Lightbox overlay */
+.lightbox {
+  display: none;              /* Hidden by default */
+  position: fixed;
+  z-index: 1000;              /* On top of everything */
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.9); /* Semi-transparent black */
+  justify-content: center;
+  align-items: center;
+  overflow: auto;
+}
+
+/* Image inside the lightbox */
+.lightbox-content {
+  max-width: 90%;
+  max-height: 80%;
+  margin: auto;
+  display: block;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+/* Caption text */
+.caption {
+  margin-top: 1rem;
+  text-align: center;
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+/* Close button */
+.close {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: #fff;
+  font-size: 2rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.close:hover {
+  color: #ff9800;
+}
+
+.error-message {
+  color: red;
+  font-size: 0.9rem;
+  margin-top: 0.25rem;
+  display: block;
+}
+
+input.invalid,
+textarea.invalid {
+  border-color: red;
+}
